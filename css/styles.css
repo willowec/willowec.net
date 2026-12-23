@@ -8,6 +8,11 @@
     --tertiary-text-color: #40798C;
 }
 
+@font-face {
+    font-family: elian;
+    src: url("../content/fonts/elian-script-rev-2-0.otf/elian-script-rev-2-0.otf");
+}
+
 h1 {
     margin: 0px 0px 10px 0px;
     color: var(--secondary-text-color);
@@ -153,4 +158,8 @@ body {
 
 p {
     font-size: medium;
+}
+
+.elian {
+    font-family: elian;
 }
